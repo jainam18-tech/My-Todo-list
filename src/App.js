@@ -1,5 +1,5 @@
 import "./App.css";
-import Header from "./MyComponent/Header";
+import  Header  from "./MyComponent/Header";
 import { Todos } from "./MyComponent/Todos";
 import React, { useState, useEffect } from "react";
 import { Footer } from "./MyComponent/Footer";
@@ -62,7 +62,7 @@ function App() {
               </>
             }
           />
-          <Route exact path="/about" element={<About/>}/>
+          <Route exact path="/about" element={<About />} />
         </Routes>
         <Footer />
       </Router>
